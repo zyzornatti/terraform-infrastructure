@@ -8,7 +8,6 @@ variable "environment" {
   type = string
 }
 
-
 variable "instance_name" {
   description = "instance name"
   type = string
